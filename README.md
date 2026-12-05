@@ -1,2 +1,5 @@
 # mahishop
-a shop app that leads to amazon
+a shop app 
+ignore app.py it is for running flask server 
+
+
